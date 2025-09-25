@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Ghoster – Graphic Novel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-gray-200 font-sans">
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-b from-black to-gray-900">
+    <h1 class="text-5xl md:text-7xl font-bold text-white drop-shadow-lg">PROJECT GHOSTER</h1>
+    <p class="mt-6 text-lg md:text-xl max-w-2xl text-gray-400">
+      Una graphic novel a colori con temi seinen dark fantasy: il lutto, la fratellanza, la vendetta, la follia e l’amore.
+    </p>
+    <div class="mt-8">
+      <a href="#newsletter" class="px-8 py-4 bg-indigo-600 rounded-2xl text-white font-bold text-lg hover:bg-indigo-700 transition">Iscriviti alla Newsletter</a>
+    </div>
+  </section>
+
+  <!-- Teaser Section -->
+  <section id="teaser" class="py-20 px-6 text-center bg-gray-900">
+    <h2 class="text-4xl font-bold mb-8 text-white">Teaser Animato</h2>
+    <div class="max-w-4xl mx-auto aspect-video rounded-2xl overflow-hidden shadow-lg">
+      <!-- Sostituisci l'URL con quello del tuo teaser YouTube -->
+      <iframe class="w-full h-full" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Teaser Project Ghoster" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section id="newsletter" class="py-20 px-6 bg-gradient-to-b from-gray-900 to-black text-center">
+    <h2 class="text-4xl font-bold mb-6 text-white">Unisciti alla Newsletter</h2>
+    <p class="text-lg text-gray-400 mb-8 max-w-xl mx-auto">
+      Rimani aggiornato sul lancio di Project Ghoster, scopri anteprime esclusive e guarda i teaser animati prima di tutti.
+    </p>
+    <!-- Form neutro da collegare a Mailchimp / Brevo -->
+    <form action="#" method="POST" class="max-w-md mx-auto flex flex-col sm:flex-row gap-4">
+      <input type="email" placeholder="Inserisci la tua email" required class="flex-1 px-4 py-3 rounded-2xl bg-gray-800 text-gray-200 focus:outline-none focus:ring-2 focus:ring-indigo-600">
+      <button type="submit" class="px-6 py-3 bg-indigo-600 rounded-2xl text-white font-semibold hover:bg-indigo-700 transition">Iscriviti</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center bg-black text-gray-600 text-sm">
+    © 2025 Project Ghoster. Tutti i diritti riservati.
+  </footer>
+
+</body>
+</html>
